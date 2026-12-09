@@ -1,0 +1,155 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "TZ",
+  "name": "Tanzania"
+ },
+ "at": "2026-12-09T08:46:19Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 207873,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11604,
+   "bytes": 899751,
+   "south": -13.7244,
+   "north": -9.4882
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11729,
+   "bytes": 899807,
+   "south": -9.4883,
+   "north": -8.2645
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11994,
+   "bytes": 899748,
+   "south": -8.2642,
+   "north": -6.9021
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 13334,
+   "bytes": 899726,
+   "south": -6.9021,
+   "north": -6.8392
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 13426,
+   "bytes": 899777,
+   "south": -6.8393,
+   "north": -6.8213
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 13118,
+   "bytes": 899740,
+   "south": -6.8213,
+   "north": -6.8063
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 13553,
+   "bytes": 899758,
+   "south": -6.8064,
+   "north": -6.7917
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 13050,
+   "bytes": 899743,
+   "south": -6.7918,
+   "north": -6.7372
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 12291,
+   "bytes": 899729,
+   "south": -6.7372,
+   "north": -6.168
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12679,
+   "bytes": 899765,
+   "south": -6.1681,
+   "north": -5.5925
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 12053,
+   "bytes": 899764,
+   "south": -5.5926,
+   "north": -4.9165
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 11596,
+   "bytes": 899809,
+   "south": -4.9166,
+   "north": -4.1704
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 11742,
+   "bytes": 899795,
+   "south": -4.1704,
+   "north": -3.3717
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 11657,
+   "bytes": 899731,
+   "south": -3.3718,
+   "north": -2.8094
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 12679,
+   "bytes": 899771,
+   "south": -2.8094,
+   "north": -2.5158
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 12241,
+   "bytes": 899756,
+   "south": -2.5159,
+   "north": -1.7696
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 9127,
+   "bytes": 705404,
+   "south": -1.7696,
+   "north": 0.4154
+  }
+ ],
+ "bytes": 15101574,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 12782,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12782,
+    "bytes": 828670,
+    "south": -11.649,
+    "north": -0.982
+   }
+  ],
+  "bytes": 828670
+ },
+ "repository": "civic-perks-osm-tz",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
